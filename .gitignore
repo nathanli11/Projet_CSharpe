@@ -1,0 +1,15 @@
+≈.DS_Store
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+*.json
+*.user
+*.suo
+*.log
+
+# Ignore all CSV except those explicitly included
+*.csv
+!/Best_Worst_Of_Options/market_data.csv
+TestResults/
